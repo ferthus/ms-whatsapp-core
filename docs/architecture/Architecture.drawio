@@ -1,0 +1,120 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5" pages="2">
+  <diagram name="Page-1" id="dfpFhbroYeZkZZmozFVq">
+    <mxGraphModel dx="2528" dy="2033" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HN3xhTci8jBTkUICiyWu-9" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#3333FF;" vertex="1" parent="1">
+          <mxGeometry x="-65" y="75" width="185" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-10" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#3333FF;" vertex="1" parent="1">
+          <mxGeometry x="190" y="40" width="460" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-1" target="HN3xhTci8jBTkUICiyWu-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-1" value="Recibe el mensaje" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="222.5" y="153.13" width="120" height="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-2" value="Cliente-1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="155" width="130" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-6" value="Whatsapp API&lt;div&gt;Meta&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="-37.5" y="90" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-7" value="Cliente-N" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="240" width="130" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-8" value="..." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="-5" y="200" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-9" target="HN3xhTci8jBTkUICiyWu-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-14" value="ms-whatsapp-core" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="345" y="65" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-15" target="HN3xhTci8jBTkUICiyWu-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-15" value="Envía el mensaje" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="222.5" y="230" width="120" height="22.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-17" target="HN3xhTci8jBTkUICiyWu-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HN3xhTci8jBTkUICiyWu-17" value="Procesamiento&amp;nbsp;&lt;div&gt;del mensaje&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="390" y="144.06" width="165" height="108.44" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-2" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;PostgreSQL" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="290" y="290" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-3" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;MongoDB" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;sketch=1;curveFitting=1;jiggle=2;" vertex="1" parent="1">
+          <mxGeometry x="460" y="290" width="92.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#3333FF;" vertex="1" parent="1">
+          <mxGeometry x="830" y="111.32" width="185" height="72.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-6" value="Sistema del cliente 1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="857.5" y="120.69" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" edge="1" parent="1" source="Mv3huoB7O0qL6J6F5Odv-23" target="Mv3huoB7O0qL6J6F5Odv-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-23" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;sketch=1;curveFitting=1;jiggle=2;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="720" y="103.13" width="42.5" height="88.75" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" edge="1" parent="1" source="Mv3huoB7O0qL6J6F5Odv-24" target="Mv3huoB7O0qL6J6F5Odv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-24" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;sketch=1;curveFitting=1;jiggle=2;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="720.005" y="220.005" width="42.5" height="88.75" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-25" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#3333FF;" vertex="1" parent="1">
+          <mxGeometry x="831" y="228.19" width="185" height="72.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-26" value="Sistema del cliente N" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="857.5" y="247.56" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-27" value="..." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="711.25" y="190" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-28" value="..." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="892.5" y="191.94" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-29" value="Message Broker" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="676.26" y="60" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-31" value="Conversaciones activas" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="270" y="360" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-17" target="Mv3huoB7O0qL6J6F5Odv-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" edge="1" parent="1" source="HN3xhTci8jBTkUICiyWu-17" target="Mv3huoB7O0qL6J6F5Odv-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-36" value="Conersaciones históricas" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="441.25" y="360" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Mv3huoB7O0qL6J6F5Odv-37" value="Arquitectura del proyecto MS-WHATSAPP-CORE" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;sketch=1;curveFitting=1;jiggle=2;fontFamily=Courier New;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="-80" width="1120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="KroxIXwb4fnnm9jRM2k4" name="Page-2">
+    <mxGraphModel dx="1426" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m--Lbnx-nonaoiuTPDYy-1" value="&lt;b&gt;Deploy en AWS&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;Usar terraform&lt;br&gt;&lt;/b&gt;&lt;div&gt;* Fargate&lt;/div&gt;&lt;div&gt;* BD&lt;/div&gt;&lt;div&gt;*Secrets&lt;/div&gt;&lt;/div&gt;&lt;div&gt;* S3&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="310" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="m--Lbnx-nonaoiuTPDYy-2" value="&lt;b&gt;Deploy en Local&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;* Docker&lt;/div&gt;&lt;div&gt;* BD&lt;/div&gt;&lt;div&gt;* .env&lt;/div&gt;&lt;/div&gt;&lt;div&gt;* Almacenamiento local&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="300" width="200" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
